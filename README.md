@@ -1,20 +1,27 @@
-🎯 Prompt Harmonizer - AI Request Conflict Resolver
+🎯 Prompt Harmonizer - Multi-Goal Conflict Resolver
 
 https://img.shields.io/badge/python-3.8+-blue.svg
 https://img.shields.io/badge/license-MIT-green.svg
 https://img.shields.io/badge/status-stable-brightgreen
-https://img.shields.io/badge/open--source-yes-9cf
+https://img.shields.io/badge/open--source-yes-brightgreen
 
-What is Prompt Harmonizer?
+About
 
-Prompt Harmonizer is a Python tool that helps you analyze complex requests before sending them to AI assistants. It performs a "pre-flight check" to identify conflicting goals in your prompts and generates a clear coordination plan.
+Prompt Harmonizer is a multi-goal conflict resolver that helps you make clear decisions when facing contradictory objectives.
 
-When you ask AI for something like "I need a high-quality report, fast and cheap", there are hidden conflicts. This tool helps you spot those issues, clarify what's most important, and get better results from AI.
+Whether you're:
+
+· Giving complex instructions to AI ("I need it high-quality, fast, and cheap")
+· Planning your study schedule ("deep focus on hard problems, broad review, and enough sleep")
+· Making product decisions ("feature-rich, simple interface, quick to launch")
+
+This tool identifies conflicting goals, clarifies priorities, and generates actionable coordination plans. It started from AI prompt optimization but works for any multi-objective decision.
 
 ✨ Key Features
 
 · Smart Analysis: Automatically identifies goals like "fast", "high-quality", or "cheap" from your requests
 · Conflict Detection: Shows when goals clash (like trying to be both fast and perfect)
+· Universal Framework: Solves "multiple conflicting objectives" in ANY domain - not just AI prompts
 · User Preference Learning: Remembers your choices using a local SQLite database
 · Flexible Interaction: Supports "skip this time", session preferences, and permanent settings
 · Actionable Plans: Generates step-by-step strategies to resolve conflicts
@@ -25,7 +32,7 @@ When you ask AI for something like "I need a high-quality report, fast and cheap
 Prerequisites
 
 · Python 3.8 or higher
-· That's it! No extra libraries needed
+· No extra libraries needed
 
 Installation & Running
 
@@ -42,7 +49,7 @@ python multi_objective_coordinator.py
 
 📖 Usage Examples
 
-Example 1: Basic Request Analysis
+Example 1: AI Request Analysis
 
 ```bash
 [user]> "I need a high-quality report, but make it fast and cheap."
@@ -53,14 +60,21 @@ Example 1: Basic Request Analysis
 # - Generate a coordination plan with priorities
 ```
 
-Example 2: Skip Questions Mode
+Example 2: Study Planning
+
+```bash
+[user]> "Need deep focus on hard problems, broad subject review, and 8 hours sleep daily"
+# Analyzes study goal conflicts and creates a balanced schedule
+```
+
+Example 3: Skip Questions Mode
 
 ```bash
 [user]> "Don't ask questions, just give me a secure and simple solution."
 # Automatically skips confirmation questions and generates a plan
 ```
 
-Example 3: View Statistics
+Example 4: View Statistics
 
 ```bash
 [user]> stats
@@ -68,8 +82,6 @@ Example 3: View Statistics
 ```
 
 🎮 Interactive Commands
-
-Once you run the program, you can use these commands:
 
 Command Description
 help Show all available commands
@@ -91,7 +103,7 @@ Preflight-Check-for-LLMs/
 
 🛠️ How It Works
 
-The tool uses several key components:
+The tool is built as a universal multi-objective coordination framework:
 
 1. Pattern Matcher: Identifies constraints in your text using keyword matching
 2. Conflict Detector: Finds conflicting goals based on known trade-off patterns
@@ -105,6 +117,7 @@ What Happens Under the Hood?
 · Uses LRU caching for faster pattern matching
 · Supports synonyms (e.g., "fast" = "quick", "rapid", "speedy")
 · Configurable similarity thresholds for constraint matching
+· Generic architecture that can be extended to new domains
 
 🤝 Contributing
 
@@ -122,7 +135,8 @@ This project is shared under the MIT License - see the LICENSE file for details.
 
 🙏 Acknowledgments
 
-· Inspired by the challenges of prompt engineering with modern LLMs
+· Inspired by the challenges of multi-objective decision making
+· Originally developed for AI prompt optimization, now a universal framework
 · Built with Python's powerful standard library
 · Thanks to all who provide feedback and contributions
 
@@ -131,9 +145,10 @@ This project is shared under the MIT License - see the LICENSE file for details.
 💡 Tips for Best Results
 
 1. Be specific: The more detailed your request, the better the analysis
-2. Use natural language: Write as you would normally talk to an AI assistant
+2. Use natural language: Write as you would normally describe a problem
 3. Try different phrasings: The tool recognizes synonyms and related terms
 4. Check your preferences: Use skip always or skip never based on your workflow
+5. Think beyond AI: Remember this framework works for study plans, project decisions, resource allocation, and more
 
 🔍 Example Output
 
@@ -165,6 +180,6 @@ Processing time: 45.23ms
 
 ---
 
-⭐ If this tool helps you, please give it a star! ⭐
+⭐ If this tool helps you, please give it a star!
 
-🐛 Found an issue or have a suggestion? Feel free to open an Issue or Pull Request!
+🐛 Found an issue or have a suggestion? Feel free to open an Issue or Pull Request
